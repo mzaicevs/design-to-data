@@ -68,6 +68,12 @@ npm run test:watch
 
 ## Installation
 
+### For Users
+
+Install directly from the Figma Community:
+
+👉 **[Get Design to Data on Figma Community](https://www.figma.com/community/plugin/1587866448558983721/design-to-data)**
+
 ### For Development
 
 1. Clone this repository:
@@ -88,10 +94,6 @@ npm run test:watch
 
 4. In Figma, go to **Plugins → Development → Import plugin from manifest**
 5. Select the `manifest.json` file from this project
-
-### For Users
-
-Coming soon to the Figma Community!
 
 ## Usage
 
