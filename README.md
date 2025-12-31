@@ -78,7 +78,7 @@ Install directly from the Figma Community:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/design-to-data.git
+   git clone https://github.com/mzaicevs/design-to-data.git
    cd design-to-data
    ```
 
